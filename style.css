@@ -1,0 +1,118 @@
+body{
+font-family:'Segoe UI',sans-serif;
+margin:0;
+background:linear-gradient(135deg,#ffd6e0,#d8caff);
+}
+
+/* HEADER */
+
+header{
+background:#ffc2d1;
+color:rgb(254, 248, 254);
+}
+
+h1{
+margin:0;
+padding:20px;
+text-align:center;
+letter-spacing:2px;
+}
+
+/* NAVBAR */
+
+.navbar{
+display:flex;
+justify-content:flex-start;
+padding:10px 30px;
+}
+
+.menu-usuario button{
+margin-right:10px;
+background:#f87696;
+border:none;
+color:white;
+padding:8px 16px;
+border-radius:20px;
+cursor:pointer;
+transition:0.3s;
+}
+
+.menu-usuario button:hover{
+background:#fff4c2;
+}
+
+/* TITULO */
+
+.titulo-tienda{
+text-align:center;
+margin-top:30px;
+}
+
+/* PRODUCTOS */
+
+.contenedor-productos{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:25px;
+padding:30px;
+}
+
+.producto{
+background:white;
+width:220px;
+border-radius:15px;
+box-shadow:0 8px 20px rgba(0,0,0,0.1);
+padding:15px;
+transition:all 0.3s ease;
+text-align:center;
+}
+
+.producto:hover{
+transform:translateY(-5px);
+box-shadow:0 10px 25px rgba(0,0,0,0.15);
+}
+
+.producto img{
+width:100%;
+height:170px;
+object-fit:cover;
+border-radius:10px;
+}
+
+.producto h3{
+margin:10px 0;
+}
+
+.producto p{
+font-size:14px;
+color:#555;
+}
+
+/* BOTONES */
+
+button{
+background:#ff7a90;
+color:white;
+border:none;
+padding:8px 15px;
+border-radius:20px;
+cursor:pointer;
+font-weight:bold;
+}
+
+button:hover{
+background:#ff5c77;
+}
+
+/* CARRITO */
+
+#carrito{
+background:white;
+width:320px;
+margin:40px auto;
+padding:20px;
+border-radius:15px;
+box-shadow:0 8px 20px rgba(0,0,0,0.1);
+text-align:center;
+}
